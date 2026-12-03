@@ -13,7 +13,9 @@
   title       = {GradTrack: Detecting Noisy Labels via Temporal Trajectories of Class-wise Gradient Misalignment},
   author      = {Chowdhury, Townim Faisal and Huy, Ta Duc and Phan, Vu Minh Hieu and van den Hengel, Anton and Verjans, Johan W. and Carneiro, Gustavo and Liao, Zhibin},
   booktitle   = {The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS)},
-  year        = {2026}
+  year        = {2026},
+  pdf         = {https://openreview.net/pdf?id=x43qiqLUSG},
+  code        = {https://github.com/AIML-MED/GradTrack}
 }
 
 @inproceedings{huy2026vse,
@@ -53,6 +55,7 @@
   year        = {2025},
   arxiv       = {2509.16822},
   website     = {https://aiml-med.github.io/Mirror-CFE/},
+  code        = {https://github.com/AIML-MED/Mirror-CFE},
   award_name  = {Oral},
   award       = {Selected for **oral presentation** at ICCV 2025, and at the Kingston AI Symposium 2026.},
   abstract    = {Counterfactual explanations (CFE) for deep image classifiers aim to reveal how minimal input changes lead to different model decisions, providing critical insights for model interpretation and improvement. However, existing CFE methods often rely on additional image encoders and generative models to create plausible images, neglecting the classifier's own feature space and decision boundaries. As such, they do not explain the intrinsic feature space and decision boundaries learned by the classifier. To address this limitation, we propose Mirror-CFE, a novel method that generates faithful counterfactual explanations by operating directly in the classifier's feature space, treating decision boundaries as mirrors that "reflect" feature representations in the mirror. Mirror-CFE learns a mapping function from feature space to image space while preserving distance relationships, enabling smooth transitions between source images and their counterfactuals. Through extensive experiments on four image datasets, we demonstrate that Mirror-CFE achieves superior performance in validity while maintaining input resemblance compared to state-of-the-art explanation methods. Finally, Mirror-CFE provides interpretable visualization of the classifier's decision process by generating step-wise transitions that reveal how features evolve as classification confidence changes.}
@@ -94,6 +97,7 @@
   year        = {2024},
   arxiv       = {2408.02001},
   html        = {https://papers.miccai.org/miccai-2024/045-Paper3895.html},
+  code        = {https://github.com/AIML-MED/AdaCBM},
   abstract    = {The integration of vision-language models such as CLIP and Concept Bottleneck Models (CBMs) offers a promising approach to explaining deep neural network (DNN) decisions using concepts understandable by humans, addressing the black-box concern of DNNs. While CLIP provides both explainability and zero-shot classification capability, its pre-training on generic image and text data may limit its classification accuracy and applicability to medical image diagnostic tasks, creating a transfer learning problem. To maintain explainability and address transfer learning needs, CBM methods commonly design post-processing modules after the bottleneck module. However, this way has been ineffective. This paper takes an unconventional approach by re-examining the CBM framework through the lens of its geometrical representation as a simple linear classification system. The analysis uncovers that post-CBM fine-tuning modules merely rescale and shift the classification outcome of the system, failing to fully leverage the system's learning potential. We introduce an adaptive module strategically positioned between CLIP and CBM to bridge the gap between source and downstream domains. This simple yet effective approach enhances classification performance while preserving the explainability afforded by the framework. Our work offers a comprehensive solution that encompasses the entire process, from concept discovery to model training, providing a holistic recipe for leveraging the strengths of GPT, CLIP, and CBM.}
 }
 

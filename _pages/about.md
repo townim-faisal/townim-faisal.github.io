@@ -41,7 +41,7 @@ I received my PhD in Computer Science from the [Australian Institute for Machine
 
 1. **Reliability:** _when should a model's data or predictions be doubted?_<br>
    Methods that detect mislabelled training data and measure uncertainty on ambiguous inputs, so unreliable samples and predictions can be flagged before they cause harm.<br>
-   _Selected work:_ [GradTrack](/publications/) (NeurIPS 2026), [Visual Semantic Entropy](https://arxiv.org/abs/2606.31407) (ECCV 2026)
+   _Selected work:_ [GradTrack](https://openreview.net/pdf?id=x43qiqLUSG) (NeurIPS 2026), [Visual Semantic Entropy](https://arxiv.org/abs/2606.31407) (ECCV 2026)
 2. **Inspectable Representations:** _what has the model learned?_<br>
    Methods that map a model's internal features to human-understandable concepts, so the knowledge it relies on can be checked against domain expertise.<br>
    _Selected work:_ [AdaCBM](https://arxiv.org/abs/2408.02001) (MICCAI 2024), [AR&D](https://arxiv.org/abs/2602.22253) (ICASSP 2026, Oral)
