@@ -1,26 +1,36 @@
 cv:
   name: Townim Faisal Chowdhury
-  label: Postdoctoral Research Associate
+  label: Research Fellow
   email: faisal.townim@gmail.com
-  location: Perth, Australia
+  location: Rochester, MN, USA
 
   sections:
     Experience:
+      - company: Išgum Lab, Department of Radiology, Mayo Clinic
+        position: Research Fellow
+        location: Rochester, MN, USA
+        start_date: 2027-01
+        summary: "Principal Investigator: Prof. Ivana Išgum. Cardiovascular imaging, trustworthy AI, multimodal deep learning."
+        highlights:
+          - Developing trustworthy deep learning methods, from segmentation to large language and multimodal models, for image-based assessment of cardiovascular disease.
+
       - company: School of Earth and Oceans, The University of Western Australia
         position: Postdoctoral Research Associate
         location: Perth, Australia
         start_date: 2026-08
+        end_date: 2027-01
         summary: "Principal Investigator: [Prof. Mark Jessell](https://research-repository.uwa.edu.au/en/persons/mark-jessell). Multimodal foundation models, trustworthy AI, geophysical AI."
         highlights:
-          - Developing generative multimodal foundation models for geophysical data, focusing on reliable uncertainty estimates and physics-informed architectures.
+          - Developed generative multimodal foundation models for geophysical data, focusing on reliable uncertainty estimates and physics-informed architectures.
 
       - company: Cystic Fibrosis Airway Research Group (CFARG)
         position: Postdoctoral Research Associate
         location: Adelaide, Australia
         start_date: 2026-03
+        end_date: 2026-12
         summary: "Principal Investigator: [A/Prof. Martin Donnelley](https://researchers.adelaide.edu.au/profile/martin.donnelley). Medical imaging, spatio-temporal analysis, respiratory health."
         highlights:
-          - Discovering reliable clinical biomarkers and building a spatio-temporal lung ventilation atlas from X-ray velocimetry (XV) imaging of children and mice with cystic fibrosis, with clinicians at the Women's and Children's Hospital, Adelaide.
+          - Discovered reliable clinical biomarkers and built a spatio-temporal lung ventilation atlas from X-ray velocimetry (XV) imaging of children and mice with cystic fibrosis, with clinicians at the Women's and Children's Hospital, Adelaide.
 
       - company: Dolby Laboratories
         position: Research Scientist Intern
@@ -94,6 +104,7 @@ cv:
 
     Service:
       - bullet: "Co-organiser, **MBH-Seg Challenge** (semi-supervised segmentation of brain haemorrhages in non-contrast CT), MICCAI 2024."
+      - bullet: "Reviewer, **ICCIT 2023** (26th International Conference on Computer and Information Technology, IEEE Bangladesh Section)."
 
     Awards:
       - title: Oral presentation, Kingston AI Symposium
