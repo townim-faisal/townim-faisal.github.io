@@ -103,6 +103,8 @@ cv:
       - bullet: "**Teaching Assistant**, North South University (2020 - 2022). Data Structures & Algorithms, Design and Analysis of Algorithms, Machine Learning, Pattern Recognition, Introduction to Java."
 
     Service:
+      - bullet: "Reviewer, **CVPR 2027** (IEEE/CVF Conference on Computer Vision and Pattern Recognition)."
+      - bullet: "Reviewer, **ICEEICT 2027** (7th International Conference on Electrical Engineering and Information & Communication Technology, MIST, Bangladesh)."
       - bullet: "Co-organiser, **MBH-Seg Challenge** (semi-supervised segmentation of brain haemorrhages in non-contrast CT), MICCAI 2024."
       - bullet: "Reviewer, **ICCIT 2023** (26th International Conference on Computer and Information Technology, IEEE Bangladesh Section)."
 
